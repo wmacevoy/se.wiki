@@ -1,1 +1,2 @@
-Welcome to the se wiki!
+# Sé — I know
+
