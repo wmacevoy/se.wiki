@@ -1,6 +1,8 @@
 # Sé — pwnd
 
-Once in a while we have something to say that we would rather not get lost in the facebook digital sea.  Something to share, but not just a consumed like a popcorn at the movies.  A quick treat in endless succession.  It is pretentious I know.
+## Hi!
+
+Once in a while we have something to say that we would rather not get lost in the facebook digital sea.  Something to share, but not just consumed like a popcorn at the movies.  A quick treat in endless succession.  It is pretentious I know.
 
 So where do we put these thoughts?  
 
@@ -14,4 +16,20 @@ So where do we put these thoughts?
 ![dev pen](images/pexels-photo-262585.jpeg)
 
 So here's what.  Github wiki.  There is version control.  No ads, links are links.  Here's to hope it doesn't get pwnd too...
+
+## A call to digital arms
+
+The anti-pwnd manefesto.
+
+* As a dev, I pledge to resist siloing.
+* Silos are good for monopolies, and bad for everyone else.
+* If your best marketing plan is to hide your customer's keys so they can't leave your parking lot, you are just going to piss them off.
+
+I know! — Warren MacEvoy
+
+
+
+
+
+
  
