@@ -4,11 +4,11 @@ Once in a while we have something to say that we would rather not get lost in th
 
 So where do we put these thoughts?  
 
-* Microsoft Office.  Such a terrible thing.  Sharing still does not really work.  The web version does not support all features, so you sometimes need to edit offline.  And now you are in locked documents and version control hell again.  Not like everyone can afford word anyways.  It's really a non-starter.
+* Microsoft Office.  Such a terrible thing.  Sharing still does not really work.  The web version does not support all features, so you sometimes need to edit offline.  And now you are in locked documents and version control hell again.  Not like everyone can afford word anyways.  It's really a non-starter. ![blank stare](https://media.giphy.com/media/GXiasDXfP0j8Q/giphy.gif)
 
-* Google Docs.  Used to love them.  Until I tried to open a doc on my phone.  *Every* time I click on a linked resource, it asks if I want to install Chrome to follow the link, like a kid kicking the back of your seat on the bus.
+* Google Docs.  Used to love them.  Until I tried to open a doc on my phone.  *Every* time I click on a linked resource, it asks if I want to install Chrome to follow the link, like a kid kicking the back of your seat on the bus. ![kicking seat](http://gph.is/11yWsGE)
 
-* Medium.  Seems like a good idea.  Try making a page and extract the URL you made a link of?  I feel the alien parasitoid slipping down my throat...
+* Medium.  Seems like a good idea.  Try making a page and extract the URL you made a link of?  I feel the alien parasitoid slipping down my throat... ![facehugger](https://en.wikipedia.org/wiki/File:Alien-The_Facehugger.png#/media/File:Alien-The_Facehugger.png)
 
 * Wordpress.  Ok, not bad.  Old school.  But what about some version control?  And I really don't want to contribute to ad-nauseam.
 
