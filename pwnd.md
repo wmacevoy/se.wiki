@@ -27,8 +27,7 @@ The anti-pwnd manefesto.
 
 I know! — Warren MacEvoy
 
-
-
+Have an [issue](https://github.com/wmacevoy/se/issues/1) with this?
 
 
 
