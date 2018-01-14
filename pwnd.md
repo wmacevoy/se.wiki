@@ -19,7 +19,7 @@ So here's what.  Github wiki.  There is version control.  No ads, links are link
 
 ## A call to digital arms
 
-The anti-pwnd manefesto.
+The anti-pwnd manifesto.
 
 * As a dev, I pledge to resist siloing.
 * Silos are good for monopolies, and bad for everyone else.
