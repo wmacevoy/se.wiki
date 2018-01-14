@@ -30,3 +30,5 @@ The virtualization manefesto.
 * Never shall I ever recommend an x86 laptop that does not support virtualization (Intel VT-x or AMD RVI).
 
 I know! — Warren MacEvoy
+
+Do you have any [issues](https://github.com/wmacevoy/se/issues/2) with this?
